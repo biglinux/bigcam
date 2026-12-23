@@ -237,7 +237,7 @@ def parse_qr(data: str) -> QrResult:
         )
 
     # Crypto
-    for prefix in ("bitcoin:", "ethereum:", "litecoin:", "dogecoin:"):
+    for prefix in ("bitcoin:", "ethereum:", "litecoin:", "dogecoin:", "nano:"):
         if lower.startswith(prefix):
             addr = stripped.split(":", 1)[1].split("?")[0]
             coin = prefix.rstrip(":")
